@@ -14,7 +14,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |9|TBD|YouNow, Flickr, YouTube, Soundcloud |||**[Design assignment]() due! (class presentations)**|
 |10|[Konstan 12](#konstan12)|Netflix, Hulu ||||
 |11|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm|||Data Analysis: last day for planning feedback |
-|12|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Puddle](https://www.puddle.com/), [NeighborGoods](http://neighborgoods.net/)||||
+|12|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)||||
 |13||||| Class Presentations (Data Analysis Assignment) |
 |14||||| [Data Analysis Assignment]() due|
 
