@@ -1,0 +1,45 @@
+READING AND SYSTEMS SUBJECT TO CHANGE 
+
+| Week | Read | Services | Additional Readings | Presentation | Assignment Due |
+|:----:|:------|:----------:|:----------------:|:-------------|:---------------|
+|0||||||
+|1|[Hollan 92](#hollan92)|Skype, Snapchat, Facebook Messenger, [Yo](https://www.justyo.co/) ||||
+|2|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, [Uber Conference](https://www.uberconference.com/)|||
+|3|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Facebook Rooms](http://www.rooms.me/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/)||||
+|4|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch||||
+|5|[Bernstein 13](#bernstein13),[Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr|||Social data explorer: last day for planning feedback |
+|6|[Boyd 12](#boyd12),[Ma 16](#ma16)|YikYak, 4chan||||
+|7|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org|||**[Social data explorer]() assignment due!**|
+|8|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [NY Times](http://nytimes.com), [Medium](http://medium.com) ||| |
+|9|TBD|YouNow, Flickr, YouTube, Soundcloud |||**[Design assignment]() due! (class presentations)**|
+|10|[Konstan 12](#konstan12)|Netflix, Hulu ||||
+|11|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm|||Data Analysis: last day for planning feedback |
+|12|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Puddle](https://www.puddle.com/), [NeighborGoods](http://neighborgoods.net/)||||
+|13||||| Class Presentations (Data Analysis Assignment) |
+|14||||| [Data Analysis Assignment]() due|
+
+## Core Readings
+
+| Week Number | Title |
+|:-----------:|:------|
+|1|<a name="hollan92"></a>Jim Hollan and Scott Stornetta. 1992. [Beyond being there](https://www.cs.colorado.edu/~palen/courses/5919/CourseReadings/Beyond%20being%20there-hollan.pdf). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '92).|
+|2|<a name="grudin94"></a>Jonathan Grudin. 1994. [Groupware and social dynamics: eight challenges for developers](https://www.lri.fr/~mbl/ENS/CSCW/2013/papers/Grudin-CACM-94.pdf). Communications of the ACM 37, 1.|
+|3|<a name="kraut12"></a>Kraut, Robert E., Paul Resnick. Building successful online communities: Evidence-based social design. MIT Press, 2012. [Chapter 1](http://kraut.hciresearch.org/sites/kraut.hciresearch.org/files/articles/Resnick10-Intro-current.pdf) (confluence [link](https://confluence.cornell.edu/download/attachments/301957968/resnick10.pdf?api=v2)).|
+|4|<a name="preece09"></a>Preece, J. and B. Shneiderman (2009) [The Reader-to-Leader Framework: Motivating Technology-Mediated Social Participation](https://confluence.cornell.edu/download/attachments/301957968/preece09.pdf?api=v2), AIS Transactions on Human-Computer Interaction, (1) 1, pp. 13-32 |
+|5|<a name="bernstein13"></a>Bernstein, Michael S. and Bakshy, Eytan and Burke, Moira and Karrer, Brian. 2013. [Quantifying the Invisible Audience in Social Networks](https://confluence.cornell.edu/download/attachments/301957968/invisibleaudience.pdf?api=v2). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '13).<br/><a name="naaman10"></a>Naaman, Mor and Boase, Jeffrey and Lai, Chih-Hui. [Is It Really About Me?: Message Content in Social Awareness Streams](https://confluence.cornell.edu/download/attachments/301957968/naamanCSCW10.pdf?api=v2). In Proceedings of the 2010 ACM Conference on Computer Supported Cooperative Work (CSCW '10).|
+|6|<a name="boyd12"></a>danah boyd. 2012. [The politics of "real names"](https://confluence.cornell.edu/download/attachments/301957968/boyd12.pdf?api=v2). Commun. ACM 55, 8 (August 2012) |
+| 6 | Xiao Ma, Jeff Hancock, Mor Naaman. CSCW 2016.|
+|7|<a name="teodoro14"></a>Rannie Teodoro, Pinar Ozturk, Mor Naaman, Winter Mason, and Janne Lindqvist. 2014. [The motivations and experiences of the on-demand mobile workforce](https://confluence.cornell.edu/download/attachments/301957968/teodoro14.pdf?api=v2). In Proceedings of the 17th ACM conference on Computer supported cooperative work & social computing (CSCW '14).|
+|8|<a name="gilbert13"></a>Eric Gilbert. 2013. [Widespread underprovision on Reddit](https://confluence.cornell.edu/download/attachments/301957968/gilbert13.pdf?api=v2). In Proceedings of the 2013 conference on Computer supported cooperative work (CSCW '13).|
+|9|TBD|
+|10|<a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
+|11|<a name="masden14"></a>Masden, Christina A. and Grevet, Catherine and Grinter, Rebecca E. and Gilbert, Eric and Edwards, W. Keith (CHI '14) [Tensions in Scaling-up Community Social Media: A Multi-neighborhood Study of Nextdoor](https://confluence.cornell.edu/download/attachments/301957968/masden14.pdf?api=v2)|
+|12|<a name="lampinen13"></a>Lampinen, Airi, Vilma Lehtinen, Coye Cheshire, and Emmi Suhonen. (CSCW '13) [Indebtedness and reciprocity in local online exchange](https://confluence.cornell.edu/download/attachments/301957968/Lampinen2013.pdf?api=v2) |
+
+## Additional Readings (will be updated weekly)
+| Week Number | Title |
+|:-----------:|:------|
+| 2 | Bin Xu, Pamara Change, Christopher L Welker, Natalya N. Bazarova, Dan Cosley. [Automatic Archiving versus Default Deletion](http://www.binxu.org/snapchat_bx_manuscript.pdf): What Snapchat Tells Us About Ephemerality in Design. |
+| 2 | [Sharing the small moments](http://www.tandfonline.com/doi/full/10.1080/1369118X.2015.1084349): ephemeral social interaction on Snapchat. |
+| 7 | Xiao Ma, Louise Barkhuus, Mor Naaman. Perceptions and Practices in Familiar Anonymity Services. In submission.|
+ 
