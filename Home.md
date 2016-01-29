@@ -38,7 +38,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 ## Additional Readings (will be updated weekly)
 | Week Number | Title |
 |:-----------:|:------|
-| 2<br/>(2/9) | Bin Xu, Pamara Change, Christopher L Welker, Natalya N. Bazarova, Dan Cosley. [Automatic Archiving versus Default Deletion](http://www.binxu.org/snapchat_bx_manuscript.pdf): What Snapchat Tells Us About Ephemerality in Design. |
+| 1<br/>(2/9) | Bin Xu, Pamara Change, Christopher L Welker, Natalya N. Bazarova, Dan Cosley. [Automatic Archiving versus Default Deletion](http://www.binxu.org/snapchat_bx_manuscript.pdf): What Snapchat Tells Us About Ephemerality in Design. |
 |  | [Sharing the small moments](http://www.tandfonline.com/doi/full/10.1080/1369118X.2015.1084349): ephemeral social interaction on Snapchat. |
 | | Rae, I., Mutlu, B., & Takayama, L. (2014). Bodies in Motion: Mobility, presence, and task awareness in telepresence. Proceedings of Human Factors in Computing Systems: CHI 2014, Toronto, Canada, 2153-2162. |
 | 7<br/>(3/15) | Xiao Ma, Louise Barkhuus, Mor Naaman. Perceptions and Practices in Familiar Anonymity Services. In submission.|
