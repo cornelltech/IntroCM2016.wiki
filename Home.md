@@ -3,18 +3,18 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 | Week | Read | Services | Additional Readings | Presentation | Assignment Due |
 |:----:|:------|:----------:|:----------------:|:-------------|:---------------|
 |0||||||
-|1<br/>(2/2)|[Hollan 92](#hollan92)|Skype, Snapchat, Facebook Messenger, [Yo](https://www.justyo.co/) ||||
-|2<br/>(2/9)|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, [Uber Conference](https://www.uberconference.com/)|||
-|3<br/>(2/18)|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Facebook Rooms](http://www.rooms.me/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/)||||
-|4<br/>(2/23)|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch||||
-|5<br/>(3/1)|[Bernstein 13](#bernstein13),[Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr|||Social data explorer: last day for planning feedback |
-|6<br/>(3/8)|[Boyd 12](#boyd12),[Ma 16](#ma16)|YikYak, 4chan||||
-|7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org|||**[Social data explorer]() assignment due!**|
-|8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [NY Times](http://nytimes.com), [Medium](http://medium.com) ||| |
-|9<br/>(4/5)|TBD|YouNow, Flickr, YouTube, Soundcloud |||**[Design assignment]() due! (class presentations)**|
-|10<br/>(4/12)|[Konstan 12](#konstan12)|Netflix, Hulu ||||
-|11<br/>(4/19)|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm|||Data Analysis: last day for planning feedback |
-|12<br/>(4/26)|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)||||
+|1<br/>(2/2)|[Hollan 92](#hollan92)|Skype, Snapchat, Facebook Messenger, [Yo](https://www.justyo.co/) ||Harrison, Omri||
+|2<br/>(2/9)|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, [Uber Conference](https://www.uberconference.com/)||Huai-Che, Claire|
+|3<br/>(2/18)|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Facebook Rooms](http://www.rooms.me/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/)||Inna, Liudan||
+|4<br/>(2/23)|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch||Hsiao-Ching, Mengjue||
+|5<br/>(3/1)|[Bernstein 13](#bernstein13),[Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Praveen, Rishav|Social data explorer: last day for planning feedback |
+|6<br/>(3/8)|[Boyd 12](#boyd12),[Ma 16](#ma16)|YikYak, 4chan||Bhagyasri||
+|7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Shreyas, Yilin|**[Social data explorer]() assignment due!**|
+|8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [NY Times](http://nytimes.com), [Medium](http://medium.com) ||Ziad, He| |
+|9<br/>(4/5)|TBD|YouNow, Flickr, YouTube, Soundcloud ||Hannah|**[Design assignment]() due! (class presentations)**|
+|10<br/>(4/12)|[Konstan 12](#konstan12)|Netflix, Hulu ||Jacqueline||
+|11<br/>(4/19)|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm||Sindhu, Thomas|Data Analysis: last day for planning feedback |
+|12<br/>(4/26)|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)||Yihan, Sasinda||
 |13<br/>(5/3)||||| Class Presentations (Data Analysis Assignment) |
 |14<br/>(5/10)||||| [Data Analysis Assignment]() due|
 
@@ -38,8 +38,8 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 ## Additional Readings (will be updated weekly)
 | Week Number | Title |
 |:-----------:|:------|
-| 1<br/>(2/9) | Bin Xu, Pamara Change, Christopher L Welker, Natalya N. Bazarova, Dan Cosley. [Automatic Archiving versus Default Deletion](http://www.binxu.org/snapchat_bx_manuscript.pdf): What Snapchat Tells Us About Ephemerality in Design. |
-|  | [Sharing the small moments](http://www.tandfonline.com/doi/full/10.1080/1369118X.2015.1084349): ephemeral social interaction on Snapchat. |
-| | Rae, I., Mutlu, B., & Takayama, L. (2014). Bodies in Motion: Mobility, presence, and task awareness in telepresence. Proceedings of Human Factors in Computing Systems: CHI 2014, Toronto, Canada, 2153-2162. |
+| 1<br/>(2/2) | Bin Xu, Pamara Change, Christopher L Welker, Natalya N. Bazarova, Dan Cosley. [Automatic Archiving versus Default Deletion](http://www.binxu.org/snapchat_bx_manuscript.pdf): What Snapchat Tells Us About Ephemerality in Design. |
+|  | Bayer, Joseph B., Nicole B. Ellison, Sarita Y. Schoenebeck, and Emily B. Falk. [Sharing the small moments: ephemeral social interaction on Snapchat](https://confluence.cornell.edu/download/attachments/301957968/Bayer2015Sharing.pdf?api=v2). Information, Communication & Society (2015): 1-22. |
+| | Rae, Irene, Bilge Mutlu, and Leila Takayama. [Bodies in motion: Mobility, presence, and task awareness in telepresence](https://confluence.cornell.edu/download/attachments/301957968/CHI14-Rae.pdf?api=v2). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI'14) |
 | 7<br/>(3/15) | Xiao Ma, Louise Barkhuus, Mor Naaman. Perceptions and Practices in Familiar Anonymity Services. In submission.|
  
