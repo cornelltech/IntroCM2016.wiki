@@ -10,7 +10,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |5<br/>(3/1)|[Bernstein 13](#bernstein13),[Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Praveen, Rishav|Social data explorer: last day for planning feedback |
 |6<br/>(3/8)|[Boyd 12](#boyd12),[Ma 16](#ma16)|YikYak, 4chan||Bhagyasri||
 |7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Shreyas, Yilin|**[Social data explorer]() assignment due!**|
-|8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [NY Times](http://nytimes.com), [Medium](http://medium.com) ||Ziad, He| |
+|8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [NY Times](http://nytimes.com), [Medium](http://medium.com) ||Zaid, He| |
 |9<br/>(4/5)|TBD|YouNow, Flickr, YouTube, Soundcloud ||Hannah|**[Design assignment]() due! (class presentations)**|
 |10<br/>(4/12)|[Konstan 12](#konstan12)|Netflix, Hulu ||Jacqueline||
 |11<br/>(4/19)|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm||Sindhu, Thomas|Data Analysis: last day for planning feedback |
