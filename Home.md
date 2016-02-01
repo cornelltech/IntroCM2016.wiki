@@ -22,7 +22,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 
 | Week Number | Title |
 |:-----------:|:------|
-|1<br/>(2/2)|<a name="hollan92"></a>Jim Hollan and Scott Stornetta. 1992. [Beyond being there](https://www.researchgate.net/publication/221519573_Beyond_Being_There). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '92).|
+|1<br/>(2/2)|<a name="hollan92"></a>Jim Hollan and Scott Stornetta. 1992. [Beyond being there](https://confluence.cornell.edu/download/attachments/301957968/hollan92.pdf?api=v2). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '92).|
 |2<br/>(2/9)|<a name="grudin94"></a>Jonathan Grudin. 1994. [Groupware and social dynamics: eight challenges for developers](https://www.lri.fr/~mbl/ENS/CSCW/2013/papers/Grudin-CACM-94.pdf). Communications of the ACM 37, 1.|
 |3<br/>(2/18)|<a name="kraut12"></a>Kraut, Robert E., Paul Resnick. Building successful online communities: Evidence-based social design. MIT Press, 2012. [Chapter 1](http://kraut.hciresearch.org/sites/kraut.hciresearch.org/files/articles/Resnick10-Intro-current.pdf) (confluence [link](https://confluence.cornell.edu/download/attachments/301957968/resnick10.pdf?api=v2)).|
 |4<br/>(2/23)|<a name="preece09"></a>Preece, J. and B. Shneiderman (2009) [The Reader-to-Leader Framework: Motivating Technology-Mediated Social Participation](https://confluence.cornell.edu/download/attachments/301957968/preece09.pdf?api=v2), AIS Transactions on Human-Computer Interaction, (1) 1, pp. 13-32 |
