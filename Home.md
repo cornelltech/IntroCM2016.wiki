@@ -5,8 +5,8 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |0||||||
 |1<br/>(2/2)|[Hollan 92](#hollan92)<br/>|Skype, Snapchat, Facebook Messenger, [Yo](https://www.justyo.co/) | [here](http://goo.gl/forms/UKxrSxSs81)|Harrison, Omri||
 |2<br/>(2/9)|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, [Etherpad](http://etherpad.org/), [Uber Conference](https://www.uberconference.com/)|[here](http://goo.gl/forms/ZmwIHPm6hw)|Huai-Che, Claire|
-|3<br/>(2/18)|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Facebook Rooms](http://www.rooms.me/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/)||Inna, Liudan||
-|4<br/>(2/23)|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch||Hsiao-Ching, Mengjue||
+|3<br/>(2/18)|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/)||Inna, Liudan||
+|4<br/>(2/23)|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch||Hsiao-Ching, Mengjue||
 |5<br/>(3/1)|[Bernstein 13](#bernstein13),[Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Praveen, Rishav|Social data explorer: last day for planning feedback |
 |6<br/>(3/8)|[Boyd 12](#boyd12),[Ma 16](#ma16)|YikYak, 4chan||Bhagyasri||
 |7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Shreyas, Yilin|**[Social data explorer]() assignment due!**|
