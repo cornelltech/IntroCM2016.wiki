@@ -49,4 +49,5 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |  | Smith, Marc A., and Peter Kollock. Communities in cyberspace. Psychology Press, 1999. (Book) |
 | 4<br/>(2/23) | Bryant, Susan L., Andrea Forte, and Amy Bruckman. [Becoming Wikipedian: transformation of participation in a collaborative online encyclopedia](http://community.hciresearch.org/sites/community.hciresearch.org/files/Bryant05-BecomingWikipedian.pdf). In Proceedings of the SIGGROUP conference on Supporting Group Work (GROUP'05). |
 | 7<br/>(3/15) | Xiao Ma, Louise Barkhuus, Mor Naaman. Perceptions and Practices in Familiar Anonymity Services. In submission.|
+| 9<br/>(4/5) | Oestreicher-Singer, Gal, and Lior Zalmanson. [Content or community? A digital business strategy for content providers in the social age](https://en-recanati.tau.ac.il/sites/nihul_en.tau.ac.il/files/RP_277_Oestreicher-Singer.pdf). 2012. Management Information Systems Quarterly (37:2), pp. 591–616.
  
