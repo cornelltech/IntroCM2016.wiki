@@ -7,7 +7,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |2<br/>(2/9)|[Grudin 94](#grudin94)|Slack, WhatsApp, Trello, [Etherpad](http://etherpad.org/), [Uber Conference](https://www.uberconference.com/)|[here](http://goo.gl/forms/ZmwIHPm6hw)|Huai-Che, Claire|
 |3<br/>(2/18)|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/)|[here](http://goo.gl/forms/gBvHrA6yiw)|Inna, Liudan||
 |4<br/>(2/23)|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch|[here](http://goo.gl/forms/xH7PRMxXtP)|Hsiao-Ching, Mengjue||
-|5<br/>(3/1)|[Bernstein 13](#bernstein13),[Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Praveen, Rishav|Social data explorer: last day for planning feedback |
+|5<br/>(3/1)|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Praveen, Rishav|Social data explorer: last day for planning feedback |
 |6<br/>(3/8)|[Boyd 12](#boyd12),[Ma 16](#ma16)|YikYak, 4chan||Bhagyasri||
 |7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Shreyas, Yilin|**[Social data explorer]() assignment due!**|
 |8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) ||Zaid, He| |
@@ -48,6 +48,9 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |  | Zhu, Haiyi, Robert E. Kraut, and Aniket Kittur. [The impact of membership overlap on the survival of online communities](http://haiyizhu.com/wp-content/uploads/2015/08/Membershipoverlap.pdf). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI'14). |
 |  | Smith, Marc A., and Peter Kollock. Communities in cyberspace. Psychology Press, 1999. (Book) |
 | 4<br/>(2/23) | Bryant, Susan L., Andrea Forte, and Amy Bruckman. [Becoming Wikipedian: transformation of participation in a collaborative online encyclopedia](http://community.hciresearch.org/sites/community.hciresearch.org/files/Bryant05-BecomingWikipedian.pdf). In Proceedings of the SIGGROUP conference on Supporting Group Work (GROUP'05). |
+|  | Luther, Kurt, and Amy Bruckman. [Leadership and success factors in online creative collaboration](http://w.kurtluther.com/pdf/Luther-Bruckman-Potentials.pdf). Potentials, IEEE 30, no. 5 (2011): 27-32. |
+|  | Hertel, Guido, Sven Niedner, and Stefanie Herrmann. [Motivation of software developers in Open Source projects: an Internet-based survey of contributors to the Linux kernel](http://nicomedia.math.upatras.gr/Free-OpenSource/Hertel_etal_MotivationInOSS_Survey.pdf). Research policy 32, no. 7 (2003): 1159-1177. |
+|  | Ames, Morgan, and Mor Naaman. [Why we tag: motivations for annotation in mobile and online media](http://www.sewillia.com/GT/MyStuff/cscwstuffs/Readings/AmesNaaman-Tagging.pdf). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI'07). |
 | 7<br/>(3/15) | Xiao Ma, Louise Barkhuus, Mor Naaman. Perceptions and Practices in Familiar Anonymity Services. In submission.|
 | 9<br/>(4/5) | Oestreicher-Singer, Gal, and Lior Zalmanson. [Content or community? A digital business strategy for content providers in the social age](https://en-recanati.tau.ac.il/sites/nihul_en.tau.ac.il/files/RP_277_Oestreicher-Singer.pdf). 2012. Management Information Systems Quarterly (37:2), pp. 591–616.
  
