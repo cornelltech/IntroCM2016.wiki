@@ -43,3 +43,5 @@ Tumblr: https://www.tumblr.com/docs/en/api/v2, https://github.com/tumblr/pytumbl
 FB:  https://github.com/pythonforfacebook/facebook-sdk
 
 Instagram: https://www.instagram.com/developer/, https://github.com/Instagram/python-instagram
+
+Apigee: https://apigee.com/providers
