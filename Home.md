@@ -8,7 +8,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |3<br/>(2/18)|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Mac Rumors forums](http://forums.macrumors.com/), [Reddit Books](http://www.reddit.com/r/books/), [GoodReads](http://www.goodreads.com/), [BeerAdvocate](http://www.beeradvocate.com/), [Chamber of Secrets](http://www.cosforums.com/)|[here](http://goo.gl/forms/gBvHrA6yiw)|Inna, Liudan||
 |4<br/>(2/23)|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Quora, Scratch|[here](http://goo.gl/forms/xH7PRMxXtP)|Hsiao-Ching, Mengjue||
 |5<br/>(3/1)|[Bernstein 13](#bernstein13), [Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr|[here](http://goo.gl/forms/cep4EPaqu6)|Praveen, Rishav| |
-|6<br/>(3/8)|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper ||Bhagyasri| 3/7 last day for planning feedback for Assignment 1 |
+|6<br/>(3/8)|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper |[here](http://goo.gl/forms/osXooc4S1D)|Bhagyasri| 3/7 last day for planning feedback for Assignment 1 |
 |7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Shreyas, Yilin|**[Social data explorer](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-1:-Social-Explorer) assignment due!**|
 |8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) ||Zaid, He| |
 |9<br/>(4/5)|TBD|YouNow, Flickr, YouTube, Soundcloud ||Hannah|**[Design assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-2:-Design) due! (class presentations)**|
