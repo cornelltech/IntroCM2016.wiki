@@ -38,3 +38,10 @@ You may use your HCI project as inspiration or source for this project, but it h
 
 ### Allowed Reusable Materials
 You are allowed to use any visual, icon, or picture from other sources in your work as long as they are in supporting role. In other words, don’t copy other people’s designs, but feel free to borrow minor visual elements.
+
+### Examples
+
+Here are a few good examples of submissions from the previous year: 
+
+* [Beacon app](https://confluence.cornell.edu/download/attachments/301957968/assignment2_example1.pdf?api=v2)
+* [Tippin](https://confluence.cornell.edu/download/attachments/301957968/assignment2_example2.pdf?api=v2)
