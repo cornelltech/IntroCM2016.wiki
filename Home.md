@@ -11,7 +11,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |6<br/>(3/8)|[Boyd 12](#boyd12), [Ma](#maInSub)|YikYak, 4chan, Whisper |[here](http://goo.gl/forms/osXooc4S1D)|Bhagyasri| 3/7 last day for planning feedback for Assignment 1 |
 |7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org|[here](http://goo.gl/forms/jWirLEayJx)|Shreyas, Yilin|**[Social data explorer](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-1:-Social-Explorer) assignment due!**|
 |8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) |[here](http://goo.gl/forms/pTcpuF20OR) |Zaid, He| |
-|9<br/>(4/5)|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud ||Hannah|**[Design assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-2:-Design) due 4/7! (class presentations)**|
+|9<br/>(4/5)|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud |[here](http://goo.gl/forms/0547dRQ9Pr) |Hannah|**[Design assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-2:-Design) due 4/7! (class presentations)**|
 |10<br/>(4/12)|[Konstan 12](#konstan12)|Netflix, Hulu ||Jacqueline||
 |11<br/>(4/19)|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm||Sindhu, Thomas|Data Analysis: last day for planning feedback |
 |12<br/>(4/26)|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)||Yihan, Sasinda||
