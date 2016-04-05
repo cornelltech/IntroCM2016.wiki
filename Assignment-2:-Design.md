@@ -45,3 +45,9 @@ Here are a few good examples of submissions from the previous year:
 
 * [Beacon app](https://confluence.cornell.edu/download/attachments/301957968/assignment2_example1.pdf?api=v2)
 * [Tippin](https://confluence.cornell.edu/download/attachments/301957968/assignment2_example2.pdf?api=v2)
+
+### Presentations
+
+You will present your project in class on April 7th. Each team's presentation should take 5-6 minutes; 6 minute limit strictly enforced. In your presentation: 1) Provide background: motivation for your app; 2) Show the main interactions and screen; 3) describe how you used Connective Media ideas in your app.
+
+Teams should test their presentation including audio *before* class time on April 7th. 
