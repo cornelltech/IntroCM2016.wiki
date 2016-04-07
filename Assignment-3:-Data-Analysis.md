@@ -1,4 +1,5 @@
-## Due Tuesday May 10th at 1pm (presentations: May 3rd 1pm)
+## Due Tuesday May 10th at 1pm 
+### Class presentations: May 3rd 1pm
 
 ## Submission Instructions:
 * Email **Nir** an iPython notebook link or HTML. Your submission should include an explanation of what analysis is being performed, not just the output (see requirements and examples below).
