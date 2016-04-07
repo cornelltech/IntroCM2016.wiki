@@ -46,8 +46,15 @@ You may use any data you wish — existing data, data you retrieve from the Web 
    * Government data: [census](http://opportunity.census.gov/), [DataUSA](http://datausa.io/)
    * [NYC Open data](https://nycopendata.socrata.com/)
 
-[The projects](http://snap.stanford.edu/class/cs224w-2013/projects.html) in a much-larger-in-scope project in a Stanford class can provide some inspiration.
 
 ### Examples
  
 Top few examples from last year to be added soon. 
+
+### Sample projects from elsewhere
+
+   * [The projects](http://snap.stanford.edu/class/cs224w-2013/projects.html) in a much-larger-in-scope project in a Stanford class can provide some inspiration.
+
+#### Research papers that can serve as inspiration
+   
+   * Coming soon
