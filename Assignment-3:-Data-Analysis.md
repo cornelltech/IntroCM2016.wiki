@@ -25,6 +25,16 @@ Your analysis can take any form, although simple (but effective) descriptive ana
 
 * Presentation: you will present your project in class on May 3rd. Each team's presentation should take 8-10 minutes; 10 minute limit sharply enforced. In your presentation: 1) Provide background: human/social motivation for your study, the high-level research questions; 2) Introduce the service and dataset you looked at; 3) describe how you addressed the questions with the data, and talk about the results; 4) if there is time, talk about extending the study e.g. with additional analysis or other datasets.
 
+### Grading criteria
+
+The following criteria will be used for grading this assignment:
+
+   * Use/explanation of Connective Media Theory
+   * Dataset choice and description: 92
+   * Correctness of analysis: 90
+   * Clarity/appropriateness of visual presentation: 90
+   * Class presentation: 90
+
 #### Tip
 Make sure to explain the figures and analysis well. Here is how you may want to explain a figure: Refer to figure; what does it demonstrate; what is the data; explain axis; pick a particular point and explain it; deliver the takeaway. For example: “Figure 2 depicts the divergent characteristics of Flickr use by male and female users. The data is from our Flickr dataset described above. The chart compares two categories, photos and contacts (on the X-axis); the count of each is represented on the Y-axis. For example, the left-most bar shows that male users have an average of 213 photos on Flickr. The figure suggest that while male users are slightly more active in photo uploads, they make much more use of the contacts and Flickr’s social network than female users.”
 
