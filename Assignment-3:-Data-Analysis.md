@@ -2,7 +2,7 @@
 ### Class presentations: May 3rd 1pm
 
 ## Submission Instructions:
-* Email **Nir** an iPython notebook link or HTML. Your submission should include an explanation of what analysis is being performed, not just the output (see requirements and examples below).
+* Email **Nir** a single PDF with a printout of your iPython notebook. Your submission should include an explanation of what analysis is being performed, the code for it, and not just the output (see requirements and examples below).
 
 * This is a group (pair) submission. Note: you cannot pair with someone you worked with on assignments 1 or 2.
 
@@ -30,10 +30,10 @@ Your analysis can take any form, although simple (but effective) descriptive ana
 The following criteria will be used for grading this assignment:
 
    * Use/explanation of Connective Media Theory
-   * Dataset choice and description: 92
-   * Correctness of analysis: 90
-   * Clarity/appropriateness of visual presentation: 90
-   * Class presentation: 90
+   * Dataset choice and description
+   * Correctness of analysis
+   * Clarity/appropriateness of visual presentation
+   * Class presentation
 
 #### Tip
 Make sure to explain the figures and analysis well. Here is how you may want to explain a figure: Refer to figure; what does it demonstrate; what is the data; explain axis; pick a particular point and explain it; deliver the takeaway. For example: “Figure 2 depicts the divergent characteristics of Flickr use by male and female users. The data is from our Flickr dataset described above. The chart compares two categories, photos and contacts (on the X-axis); the count of each is represented on the Y-axis. For example, the left-most bar shows that male users have an average of 213 photos on Flickr. The figure suggest that while male users are slightly more active in photo uploads, they make much more use of the contacts and Flickr’s social network than female users.”
@@ -59,12 +59,19 @@ You may use any data you wish — existing data, data you retrieve from the Web 
 
 ### Examples
  
-Top few examples from last year to be added soon. 
+* [Gowalla](https://confluence.cornell.edu/download/attachments/301957968/assgn3_ex1.pdf?api=v2)
+* [RateBeer](https://confluence.cornell.edu/download/attachments/301957968/assgn3_ex2.pdf?api=v2)
+* [Instagram](https://confluence.cornell.edu/download/attachments/301957968/assgn3_ex3.pdf?api=v2)
 
-### Sample projects from elsewhere
+### Inspirational projects and resources
 
-   * [The projects](http://snap.stanford.edu/class/cs224w-2013/projects.html) in a much-larger-in-scope project in a Stanford class can provide some inspiration.
+* [The projects](http://snap.stanford.edu/class/cs224w-2013/projects.html) in a much-larger-in-scope project in a Stanford class can provide some inspiration.
+* [America's Best Burrito](http://fivethirtyeight.com/features/americas-best-burrito/).
+* [D3](https://github.com/mbostock/d3/wiki/Gallery).
 
 #### Research papers that can serve as inspiration
    
-   * Coming soon
+* Shahaf, Dafna, Carlos Guestrin, and Eric Horvitz. [Metro maps of science](http://www.cs.cmu.edu/~dshahaf/kdd2012-shahaf-guestrin-horvitz.pdf). (KDD 2012).
+* Grinberg, Nir, Mor Naaman, Blake Shaw, and Gilad Lotan. [Extracting Diurnal Patterns of Real World Activity from Social Media](http://www.nirg.net/papers/grinberg-icwsm2013-extracting.pdf). (ICWSM 2013).
+* Kittur, Aniket, Bongwon Suh, Bryan A. Pendleton, and Ed H. Chi. [He says, she says: conflict and coordination in Wikipedia](https://www.researchgate.net/profile/Ed_Chi/publication/200772986_He_Says_She_Says_Conflict_and_Coordination_in_Wikipedia/links/09e4150f999ef88a15000000.pdf). (CHI 2007).
+* Chancellor, Stevie, Jessica Annette Pater, Trustin A. Clear, Eric Gilbert, and Munmun De Choudhury. [#thyghgapp: Instagram Content Moderation and Lexical Variation in Pro-Eating Disorder Communities](http://www.munmund.net/pubs/cscw16_thyghgapp.pdf). (CSCW 2016).
