@@ -12,7 +12,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |7<br/>(3/15)|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, [UpWork](https://www.upwork.com/), Zooniverse.org|[here](http://goo.gl/forms/jWirLEayJx)|Shreyas, Yilin|**[Social data explorer](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-1:-Social-Explorer) assignment due!**|
 |8<br/>(3/22)|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), Quartz App, [Medium](http://medium.com) |[here](http://goo.gl/forms/pTcpuF20OR) |Zaid, He| |
 |9<br/>(4/5)|[Tang 16](#tang16)|YouNow, Flickr, YouTube, Soundcloud |[here](http://goo.gl/forms/0547dRQ9Pr) |Hannah|**[Design assignment](https://github.com/cornelltech/IntroCM2016/wiki/Assignment-2:-Design) due 4/7! (class presentations)**|
-|10<br/>(4/12)|[Konstan 12](#konstan12)|Netflix, Hulu ||Jacqueline||
+|10<br/>(4/12)|[Konstan 12](#konstan12)|Netflix, Hulu |[here](http://goo.gl/forms/KIUcrZujB1)|Jacqueline||
 |11<br/>(4/19)|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), Swarm||Sindhu, Thomas|Data Analysis: last day for planning feedback |
 |12<br/>(4/26)|[Lampinen 13](#lampinen13)|Lyft, AirBnB, [Peerby](https://www.peerby.com/), [NeighborGoods](http://neighborgoods.net/)||Yihan, Sasinda||
 |13<br/>(5/3)||||| Class Presentations (Data Analysis Assignment) |
@@ -32,7 +32,7 @@ READING AND SYSTEMS SUBJECT TO CHANGE
 |7<br/>(3/15)|<a name="teodoro14"></a>Rannie Teodoro, Pinar Ozturk, Mor Naaman, Winter Mason, and Janne Lindqvist. 2014. [The motivations and experiences of the on-demand mobile workforce](https://confluence.cornell.edu/download/attachments/301957968/teodoro14.pdf?api=v2). In Proceedings of the 17th ACM conference on Computer supported cooperative work & social computing (CSCW '14).|
 |8<br/>(3/22)|<a name="gilbert13"></a>Eric Gilbert. 2013. [Widespread underprovision on Reddit](https://confluence.cornell.edu/download/attachments/301957968/gilbert13.pdf?api=v2). In Proceedings of the 2013 conference on Computer supported cooperative work (CSCW '13).|
 |9<br/>(4/5)|<a name="tang16"></a>John C. Tang, Gina Venolia, and Kori Inkpen. [Meerkat and Periscope: I Stream, You Stream, Apps Stream for Live Streams](https://confluence.cornell.edu/download/attachments/301957968/tang2016.pdf?api=v2). (CHI '16), in press.|
-|10<br/>(4/12)| - <a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
+|10<br/>(4/12)| <a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
 |11<br/>(4/19)|<a name="masden14"></a>Masden, Christina A. and Grevet, Catherine and Grinter, Rebecca E. and Gilbert, Eric and Edwards, W. Keith (CHI '14) [Tensions in Scaling-up Community Social Media: A Multi-neighborhood Study of Nextdoor](https://confluence.cornell.edu/download/attachments/301957968/masden14.pdf?api=v2)|
 |12<br/>(4/26)|<a name="lampinen13"></a>Lampinen, Airi, Vilma Lehtinen, Coye Cheshire, and Emmi Suhonen. (CSCW '13) [Indebtedness and reciprocity in local online exchange](https://confluence.cornell.edu/download/attachments/301957968/Lampinen2013.pdf?api=v2) |
 
