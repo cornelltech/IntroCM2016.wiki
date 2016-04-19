@@ -6,7 +6,7 @@
 
 * This is a group (pair) submission. Note: you cannot pair with someone you worked with on assignments 1 or 2.
 
-* If you want, you can receive feedback on your idea by April 19.
+* If you want, you can receive feedback on your idea by April 23 (UPDATED).
 
 ## Assignment Description
 
@@ -21,7 +21,7 @@ Your analysis can take any form, although simple (but effective) descriptive ana
 
 * Include a description of the dataset and when/how it was retrieved. Use a dataset that includes at least 10,000 data points.
 
-* Perform multiple types of analysis on that data, and present the outcome in a number of clear and well-explained figures. You probably want to explore the key variables and their relationship to each other, or develop new features that are derived from these variables and use them. 
+* Perform multiple types of analysis on that data, and present the outcome in a number of clear and well-explained figures. You probably want to explore at least two or three key variables and their relationship to each other, or develop new features that are derived from these variables and use them. Think: what is your unit of analysis (a person/user? an article? some well-defined group? A beer?) and what question would you like to ask about it that relates to CM/PsySocial?
 
 * Presentation: you will present your project in class on May 3rd. Each team's presentation should take 8-10 minutes; 10 minute limit sharply enforced. In your presentation: 1) Provide background: human/social motivation for your study, the high-level research questions; 2) Introduce the service and dataset you looked at; 3) describe how you addressed the questions with the data, and talk about the results; 4) if there is time, talk about extending the study e.g. with additional analysis or other datasets.
 
